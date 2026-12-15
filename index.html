@@ -1,24 +1,135 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My DevOps Project</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamis Ahammed K | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">Hamis<span>.</span></a>
+      <nav id="nav-menu" class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
 
-    <h1>Welcome to My DevOps Project</h1>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Hamis Ahammed K</h1>
+      <h2 class="subtitle">Software & Cloud Enthusiast | Web Developer</h2>
+      <p class="hero-desc">
+        Passionate about building clean, scalable web applications, automating deployments, and solving real-world problems through code.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+      </div>
+    </div>
+  </section>
 
-    <p>
-        This application is deployed
-        using Docker on AWS EC2.
-    </p>
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-card">
+        <p>
+          I am <strong>Hamis Ahammed K</strong>, a dedicated developer with a strong interest in modern web technologies, Linux environments, cloud infrastructure, and containerization. I enjoy turning ideas into reliable, user-friendly software and continuously sharpening my engineering skills.
+        </p>
+      </div>
+    </div>
+  </section>
 
-    <button onclick="showMessage()">
-        Click Me
-    </button>
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills & Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <p>HTML5, CSS3, JavaScript (ES6+), Responsive Design</p>
+        </div>
+        <div class="skill-card">
+          <h3>Backend & Scripting</h3>
+          <p>Node.js, Python, Bash Scripting, REST APIs</p>
+        </div>
+        <div class="skill-card">
+          <h3>DevOps & Cloud</h3>
+          <p>Docker, Linux, Git & GitHub, Nginx, AWS</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Containerized Portfolio</h3>
+          <p>A responsive personal portfolio packaged with Docker and served via Nginx on a Linux cloud instance.</p>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Docker</span>
+          </div>
+        </article>
 
+        <article class="project-card">
+          <h3>TaskFlow Web App</h3>
+          <p>An interactive productivity dashboard for organizing daily tasks with local storage persistence.</p>
+          <div class="tags">
+            <span>JavaScript</span>
+            <span>CSS3</span>
+            <span>UI/UX</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>Server Health Monitor</h3>
+          <p>A lightweight Linux shell utility to monitor CPU, memory, and disk usage with automated alerts.</p>
+          <div class="tags">
+            <span>Linux</span>
+            <span>Bash</span>
+            <span>Automation</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Hamis Ahammed K. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
